@@ -18,6 +18,7 @@ import java.util.concurrent.ConcurrentHashMap;
 
 
 public class PlanaSpringContext {
+    //BeanDefinitionMap ===> singletonMap
     private final ConcurrentHashMap<String,Object> singletonMap = new ConcurrentHashMap<>();
     private final ConcurrentHashMap<String,BeanDefinition> beanDefinitionHashMap = new ConcurrentHashMap<>();
     private final List<BeanPostProcessor> beanPostProcessorList = new ArrayList<>();

@@ -15,6 +15,7 @@
         <module>PlanaDubbo</module>
         <module>PlanaMybatis</module>
         <module>PlanaRedis</module>
+        <module>PlanaDubboDemo</module>
     </modules>
 
     <properties>

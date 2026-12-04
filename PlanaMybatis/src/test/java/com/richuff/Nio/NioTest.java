@@ -18,7 +18,7 @@ import java.util.stream.Collectors;
 public class NioTest {
     @Test
     public void mainTest() throws IOException {
-        Path path = Paths.get("D:\\Mygit\\PlanaSpringTemplate\\PlanaMybatis\\src\\test\\java\\com\\richuff\\Nio\\test.txt");
+        Path path = Paths.get("src/test/java/com/richuff/Nio/test.txt");
         try(FileChannel channel = FileChannel.open(path, StandardOpenOption.READ)){
             ByteBuffer buffer = ByteBuffer.allocate(1024);
             while (channel.read(buffer) > 0){

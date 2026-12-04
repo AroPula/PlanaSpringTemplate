@@ -13,7 +13,7 @@ public class TestDom4j {
     @Test
     public void Dom4jTest()  {
         SAXReader reader = new SAXReader();
-        File file = new File("D:\\Mygit\\PlanaSpringTemplate\\PlanaMybatis\\src\\test\\resources\\Book.xml");
+        File file = new File("src/test/resources/Book.xml");
         try {
             Document read = reader.read(file);
             Element rootElement = read.getRootElement();

@@ -11,7 +11,7 @@ import java.lang.reflect.InvocationTargetException;
 public class Sjms {
     @Test
     public void TestBuilder() throws NoSuchMethodException, InvocationTargetException, InstantiationException, IllegalAccessException {
-        MyObject cmn = MyObject.Builder().setName("cmn").setAge(100).setEmail("123@qq.com").setPhone("123").build();
+        MyObject cmn = MyObject.Builder().setName("cmn").setAge(100).setEmail("user@example.com").setPhone("123").build();
         System.out.println("cmn = " + cmn);
         Constructor<MyObject> constructor = MyObject.class.getConstructor();
         MyObject myObject = constructor.newInstance();

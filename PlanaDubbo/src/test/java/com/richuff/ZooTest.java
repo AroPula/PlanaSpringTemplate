@@ -21,14 +21,14 @@ public class ZooTest {
 //        ExponentialBackoffRetry retry = new ExponentialBackoffRetry(3000, 10);
 //
 //         client =
-//                CuratorFrameworkFactory.newClient("192.168.3.133:2181", 60 * 1000, 15 * 1000, retry);
+//                CuratorFrameworkFactory.newClient("127.0.0.1:2181", 60 * 1000, 15 * 1000, retry);
 //        //开启服务端
 //        client.start();
         ExponentialBackoffRetry retry = new ExponentialBackoffRetry(3000, 10);
         CuratorFramework nClient = CuratorFrameworkFactory.builder()
                 .sessionTimeoutMs(60 * 1000)
                 .connectionTimeoutMs(15 * 1000)
-                .connectString("192.168.3.133:2181")
+                .connectString("127.0.0.1:2181")
                 .retryPolicy(retry).build();
         client = nClient;
         nClient.start();
